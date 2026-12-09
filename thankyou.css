@@ -1,0 +1,511 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --red: #ed2939;
+    --red-light: #ff5260;
+    --blue: #1769aa;
+    --dark: #080d18;
+    --white: #ffffff;
+    --muted: #b9c1d0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: var(--dark);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            rgba(5, 9, 18, 0.86),
+            rgba(5, 9, 18, 0.94)
+        ),
+        url("bg.jpg")
+        center / cover no-repeat;
+
+    z-index: -1;
+}
+
+/* =========================
+   SCROLL PROGRESS
+========================= */
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--red);
+    z-index: 2000;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    width: 100%;
+    padding: 30px 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    animation: slideDown 1s ease forwards;
+}
+
+/* HEADER */
+.header {
+    position: absolute;
+    top: 20px;
+    left: 5%;
+    width: 90%;
+    padding: 15px 10px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    z-index: 1000;
+}
+
+/* LOGO */
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo-icon {
+    color: #ff3030;
+    margin-right: 8px;
+}
+
+.logo-dot {
+    color: #ff3030;
+}
+
+/* NAVIGATION */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.navbar a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+
+    padding: 11px 17px;
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+.navbar a span {
+    font-size: 18px;
+    color: #ff4545;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background: #d92332;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.navbar a:hover span,
+.navbar a.active span {
+    color: white;
+}
+
+/* =========================
+   THANK YOU SECTION
+========================= */
+
+.thankyou-section {
+    min-height: 100vh;
+
+    padding: 140px 7% 80px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.thankyou-card {
+    position: relative;
+
+    width: 100%;
+    max-width: 760px;
+
+    padding: 60px 45px;
+
+    text-align: center;
+
+    background: rgba(12, 21, 37, 0.9);
+
+    border: 1px solid rgba(237, 41, 57, 0.45);
+    border-radius: 20px;
+
+    box-shadow:
+        0 0 60px rgba(23, 105, 170, 0.15),
+        12px 12px 0 rgba(23, 105, 170, 0.15);
+
+    animation: appear 0.8s ease both;
+
+    overflow: hidden;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SUCCESS ICON */
+
+.success-icon {
+    width: 85px;
+    height: 85px;
+
+    margin: 0 auto 28px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: rgba(74, 203, 135, 0.12);
+    border: 2px solid #4acb87;
+
+    box-shadow: 0 0 30px rgba(74, 203, 135, 0.15);
+}
+
+.success-icon span {
+    color: #4acb87;
+    font-size: 45px;
+    font-weight: 600;
+}
+
+/* TEXT */
+
+.section-tag {
+    display: block;
+
+    color: var(--red-light);
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+}
+
+.thankyou-card h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(42px, 7vw, 68px);
+    margin-bottom: 15px;
+}
+
+.thankyou-card h1 span {
+    color: var(--red-light);
+}
+
+.thankyou-card h2 {
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.thankyou-card > p {
+    max-width: 540px;
+    margin: 0 auto;
+
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* STATUS */
+
+.thankyou-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 30px 0;
+    padding: 10px 16px;
+
+    border: 1px solid rgba(74, 203, 135, 0.3);
+    border-radius: 30px;
+
+    color: #75dfa8;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+
+    background: #4acb87;
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px #4acb87;
+}
+
+/* BUTTONS */
+
+.thankyou-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 13px 20px;
+
+    border-radius: 8px;
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.btn-primary {
+    background: var(--red);
+    border: 1px solid var(--red);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #c91d2c;
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 25px rgba(237, 41, 57, 0.25);
+}
+
+.btn-outline {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+}
+
+.btn-outline:hover {
+    border-color: var(--red);
+    color: var(--red-light);
+    transform: translateY(-4px);
+}
+
+/* SPIDER-MAN DECORATION */
+
+.thankyou-decoration {
+    margin-top: 50px;
+    padding-top: 22px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    color: var(--muted);
+
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+.thankyou-decoration strong {
+    color: var(--red-light);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+}
+
+.web-decoration {
+    position: absolute;
+    color: var(--red-light);
+    font-size: 35px;
+    opacity: 0.5;
+    animation: floating 3s ease-in-out infinite;
+}
+
+.web-one {
+    top: 25px;
+    right: 30px;
+}
+
+.web-two {
+    bottom: 25px;
+    left: 30px;
+    animation-delay: 1s;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    padding: 25px 10%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    background: rgba(4, 7, 14, 0.9);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-logo {
+    color: white;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    color: var(--red);
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 650px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+
+        position: absolute;
+        top: 70px;
+        right: 5%;
+
+        width: 200px;
+        padding: 12px;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        background: rgba(8, 13, 24, 0.97);
+
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 12px;
+    }
+
+    .navbar.show {
+        display: flex;
+    }
+
+    .navbar a {
+        width: 100%;
+    }
+
+    .thankyou-section {
+        padding: 120px 6% 60px;
+    }
+
+    .thankyou-card {
+        padding: 45px 22px;
+    }
+
+    .thankyou-card h2 {
+        font-size: 16px;
+    }
+
+    .thankyou-buttons {
+        flex-direction: column;
+    }
+
+    .thankyou-buttons .btn {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}

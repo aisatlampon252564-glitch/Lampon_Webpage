@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Mark Anthony</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Blog CSS -->
+    <link rel="stylesheet" href="blog.css">
+</head>
+<body>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🕷</span>
+            Anthony<span class="logo-dot">.</span>
+        </a>
+
+        <nav class="navbar" id="navbar">
+            <a href="home.html"><span>⌂</span> Home</a>
+            <a href="about.html"><span>♙</span> About</a>
+            <a href="contact.html"><span>✉</span> Contact</a>
+            <a href="blog.html" class="active"><span>✎</span> Blog</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Blog Hero -->
+        <section class="blog-hero">
+            <div class="hero-content reveal">
+                <span class="section-label">MY PERSONAL SPACE</span>
+
+                <h1>
+                    Welcome to My
+                    <span>Blog.</span>
+                </h1>
+
+                <p>
+                    A place where I share my thoughts, experiences,
+                    creativity, and things I learn along the way.
+                </p>
+
+                <a href="#blog-posts" class="hero-btn">
+                    Explore Articles <span>↘</span>
+                </a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="web-circle web-circle-one"></div>
+                <div class="web-circle web-circle-two"></div>
+                <div class="spider-symbol">🕷</div>
+                <span class="floating-text">THINK · CREATE · SHARE</span>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="blog-section" id="blog-posts">
+
+            <div class="section-heading reveal">
+                <span class="section-label">LATEST STORIES</span>
+                <h2>Explore My <span>Articles</span></h2>
+                <p>Discover stories, ideas, and experiences from my journey.</p>
+            </div>
+
+            <!-- Search -->
+            <div class="blog-controls reveal">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="text"
+                        id="blogSearch"
+                        placeholder="Search articles..."
+                        aria-label="Search articles">
+                </div>
+
+                <!-- Categories -->
+                <div class="category-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="personal">Personal</button>
+                    <button class="filter-btn" data-filter="technology">Technology</button>
+                    <button class="filter-btn" data-filter="creativity">Creativity</button>
+                </div>
+            </div>
+
+            <!-- Blog Cards -->
+            <div class="blog-grid" id="blogGrid">
+
+                <!-- Blog 1 -->
+                <article class="blog-card reveal" data-category="personal">
+                    <div class="blog-image image-one">
+                        <span class="image-icon">✦</span>
+                        <span class="image-number">01</span>
+                    </div>
+
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>PERSONAL</span>
+                            <span>5 MIN READ</span>
+                        </div>
+
+                        <h3>My Journey as a Student</h3>
+
+                        <p>
+                            Every journey starts with a single step.
+                            Here are some thoughts about learning,
+                            growing, and discovering new things.
+                        </p>
+
+                        <a href="#post-one" class="read-more"
+                            data-title="My Journey as a Student"
+                            data-description="Every journey starts with a single step. Being a student is about learning new things, facing challenges, and improving little by little. Every experience helps me grow and become better.">
+                            Read More <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog 2 -->
+                <article class="blog-card reveal" data-category="technology">
+                    <div class="blog-image image-two">
+                        <span class="image-icon">⌘</span>
+                        <span class="image-number">02</span>
+                    </div>
+
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>TECHNOLOGY</span>
+                            <span>4 MIN READ</span>
+                        </div>
+
+                        <h3>Learning Web Development</h3>
+
+                        <p>
+                            Exploring HTML, CSS, and JavaScript while
+                            creating my own website and learning how
+                            everything works together.
+                        </p>
+
+                        <a href="#post-two" class="read-more"
+                            data-title="Learning Web Development"
+                            data-description="Web development allows me to turn ideas into real websites. Through HTML, CSS, and JavaScript, I am learning how to build layouts, add styles, and create interactive experiences.">
+                            Read More <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Blog 3 -->
+                <article class="blog-card reveal" data-category="creativity">
+                    <div class="blog-image image-three">
+                        <span class="image-icon">✧</span>
+                        <span class="image-number">03</span>
+                    </div>
+
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span>CREATIVITY</span>
+                            <span>3 MIN READ</span>
+                        </div>
+
+                        <h3>Finding Inspiration in Creativity</h3>
+
+                        <p>
+                            Creativity is everywhere. Sometimes,
+                            inspiration comes from simple things,
+                            favorite designs, and everyday experiences.
+                        </p>
+
+                        <a href="#post-three" class="read-more"
+                            data-title="Finding Inspiration in Creativity"
+                            data-description="Creativity is a way to express ideas and imagination. Inspiration can come from favorite colors, anime, designs, music, and everyday experiences. The important thing is to keep experimenting and creating.">
+                            Read More <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="no-results" id="noResults">
+                No articles found. Try another search.
+            </p>
+
+        </section>
+
+        <!-- Blog Quote -->
+        <section class="blog-quote reveal">
+            <span class="quote-symbol">“</span>
+            <h2>Every story has a beginning. <span>Keep creating yours.</span></h2>
+            <p>THINK BIG · STAY CREATIVE · NEVER STOP LEARNING</p>
+        </section>
+
+    </main>
+
+    <!-- Read More Modal -->
+    <div class="blog-modal" id="blogModal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose"
+                aria-label="Close article">×</button>
+
+            <span class="section-label">BLOG ARTICLE</span>
+            <h2 id="modalTitle">Article Title</h2>
+            <p id="modalDescription">Article description</p>
+
+            <button class="modal-button" id="modalDone">Close Article</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© <span id="year"></span> Mark Anthony. All Rights Reserved.</p>
+        <p>Designed with <span>♥</span> and creativity.</p>
+    </footer>
+
+    <!-- Blog JavaScript -->
+    <script src="blog.js"></script>
+
+</body>
+</html>
